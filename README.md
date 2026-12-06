@@ -253,7 +253,14 @@ Q-Remote is designed for **internet remote access** to your shack, but please:
 
 ## License
 
-MIT
+This project is licensed under the **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)** — see [`LICENSE`](LICENSE).
+
+**Allowed:** private/hobby rebuilds, amateur radio use, modification and further development without commercial intent.  
+**Not allowed:** using or distributing the software to make money (sales, paid services, commercial products, etc.).
+
+Copyright (c) 2026 Patric Elsen DF7ZZ.
+
+Third-party components (e.g. FastAPI, Socket.IO, browser libraries) keep their own licenses.
 
 ---
 
